@@ -51,8 +51,8 @@ Currently, I'm learning, building, and exploring one project at a time.
 
 <a href="https://github.com/rodinaasfour665-ctrl?tab=overview">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=rodinaasfour665-ctrl&amp;bg_color=211D17&amp;color=FCD34D&amp;line=F59E0B&amp;point=D1D5DB&amp;hide_border=true&amp;area=true">
-    <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=rodinaasfour665-ctrl&amp;bg_color=FFFBEB&amp;color=786345&amp;line=92400E&amp;point=B45309&amp;hide_border=true&amp;area=true" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+    <img alt="Contribution activity graph" src="./assets/activity-light.svg" width="100%">
   </picture>
 </a>
 
