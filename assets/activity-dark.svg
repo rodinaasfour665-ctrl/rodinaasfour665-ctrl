@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="GitHub contribution activity">
+<rect width="1000" height="300" rx="12" fill="#211D17"/>
+<g font-family="Verdana,Arial,sans-serif" fill="#FCD34D">
+<text x="500" y="31" text-anchor="middle" font-size="19" font-weight="600">Contribution activity · Last 30 days</text>
+<text x="500" y="146" text-anchor="middle" font-size="17">Activity graph awaiting its first update.</text>
+<text x="500" y="178" text-anchor="middle" font-size="13">Run the GitHub Actions workflow to load contributions.</text>
+</g></svg>
