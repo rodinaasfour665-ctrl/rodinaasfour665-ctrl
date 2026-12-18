@@ -49,12 +49,6 @@ Currently, I'm learning, building, and exploring one project at a time.
 
 *A small map of my progress.*
 
-<a href="https://github.com/rodinaasfour665-ctrl?tab=overview">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-    <img alt="Contribution activity graph" src="./assets/activity-light.svg" width="100%">
-  </picture>
-</a>
 
 ## Let's connect
 
